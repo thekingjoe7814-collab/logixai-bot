@@ -1,84 +1,84 @@
-# Aura - Advanced Unified Reasoning Assistant
+# Aura - Neural Network-Powered Coding AI
 
 **Developed by Logix**
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![No Dependencies](https://img.shields.io/badge/Dependencies-None-green.svg)
-![Version](https://img.shields.io/badge/Version-2.0.0-purple.svg)
+![Version](https://img.shields.io/badge/Version-3.0.0-purple.svg)
+![Neural Network](https://img.shields.io/badge/Engine-Neural_Network-red.svg)
 
 ---
 
 ## Overview
 
-**Aura** is a sophisticated AI assistant built entirely in Python with **zero external dependencies**. It features advanced natural language understanding, context-aware conversations, sentiment analysis, a knowledge base, task management, and a modern GUI — all powered by pure Python and tkinter.
+**Aura** is a real neural network-powered coding AI built entirely from scratch in pure Python. No PyTorch. No TensorFlow. No NumPy. Every neuron, every matrix operation, every gradient — hand-coded from first principles.
+
+It runs in your terminal with animated effects and generates actual code using a custom-built language model.
 
 ---
 
 ## Features
 
-### Core Intelligence
-- **Natural Language Understanding** — Pattern matching with regex-based intent recognition
-- **Sentiment Analysis Engine** — Real-time mood detection with intensifiers and negation handling
-- **Context-Aware Memory** — Remembers user preferences, names, and conversation history
-- **Knowledge Base** — Built-in facts on science, technology, math, philosophy + learning capability
-- **Mathematical Engine** — Safe expression evaluator supporting trig, logarithms, factorial, and more
+### Real Neural Network
+- **Custom Matrix class** — Full linear algebra (multiplication, transpose, Hadamard, softmax)
+- **Multi-layer network** — Forward pass, backpropagation, gradient clipping
+- **Character-level language model** — Predicts next characters for code generation
+- **Live training** — Feed it code and it learns new patterns in real-time
+- **Xavier initialization** — Proper weight scaling for deep networks
+- **Tanh + Softmax** — Hidden layer activations with softmax output
 
-### Productivity
-- **Task Management** — Add, complete, remove, and list tasks with priority levels
-- **Session Statistics** — Track conversation metrics, top topics, and session duration
-- **Chat Export** — Save conversation history to text files
-- **Learning System** — Teach Aura new facts that persist across sessions
+### Markov Chain Generator
+- **N-gram model** — Learns code token sequences
+- **Temperature sampling** — Control creativity vs. determinism
+- **Extensible corpus** — Trains on Python, JavaScript, algorithms, data structures
 
-### Interface
-- **Modern GUI** — Clean, responsive tkinter interface with sidebar quick actions
-- **4 Color Themes** — Dark, Light, Cyberpunk, and Ocean themes
-- **Typing Indicators** — Simulated thinking animation
-- **Keyboard Shortcuts** — Ctrl+L (clear), Ctrl+T (theme), Ctrl+Q (quit)
+### Code Intelligence
+- **Generate**: Functions, classes, algorithms, data structures, APIs, decorators, generators
+- **Explain**: Sort, recursion, async, decorators, testing, databases, error handling
+- **Debug**: Error analysis strategies and common fix patterns
+- **Optimize**: Performance and readability improvements
+
+### Terminal UI
+- **Matrix rain intro** — Animated startup sequence
+- **Gradient text** — 24-bit RGB color gradients
+- **Typing effects** — Character-by-character output with variable speed
+- **Spinner animations** — Braille character spinners with color cycling
+- **Progress bars** — Gradient-filled loading indicators
+- **Neural activity display** — Brain emoji + random node visualization
+- **Syntax highlighting** — Keywords, strings, numbers, comments colored
+- **Full ANSI support** — 256-color and truecolor (24-bit) escape sequences
 
 ---
 
 ## Requirements
 
-- Python 3.8 or higher
-- tkinter (included with standard Python installations)
-- **No external packages required**
+- Python 3.8+
+- A terminal with ANSI/Unicode support (most modern terminals)
+- **Zero external packages**
 
 ---
 
-## Installation & Usage
+## Usage
 
 ```bash
-# Clone the repository
-git clone https://github.com/thekingjoe7814-collab/logixai-bot.git
-cd logixai-bot
-
-# Run Aura
 python3 aura.py
 ```
 
-That's it — no `pip install`, no virtual environments, no API keys needed.
+### Commands
 
----
-
-## Commands
-
-| Command | Description |
-|---------|-------------|
-| `help` | Show all capabilities |
-| `tell me about [topic]` | Query knowledge base |
-| `calculate [expression]` | Math evaluation |
-| `random fact` | Get a random fact |
-| `tell me a joke` | Get a programming joke |
-| `motivate me` | Get an inspirational quote |
-| `add task: [description]` | Add a task |
-| `complete task #[id]` | Mark task complete |
-| `show tasks` | List all tasks |
-| `remember [fact]` | Teach Aura something |
-| `my name is [name]` | Introduce yourself |
-| `system info` | System information |
-| `theme [dark/light/cyberpunk/ocean]` | Change theme |
-| `stats` | Session statistics |
-| `clear` | Clear chat |
+```
+> generate a binary search tree
+> write a quicksort algorithm
+> create a REST API server
+> explain decorators
+> how to use async/await
+> fix TypeError in my code
+> optimize this function
+> train [paste code here]    # Feed the neural network
+> learn [text]               # Add to Markov model
+> help                       # Show all commands
+> exit                       # Quit
+```
 
 ---
 
@@ -86,34 +86,74 @@ That's it — no `pip install`, no virtual environments, no API keys needed.
 
 ```
 aura.py
-├── Config              — Global configuration
-├── Themes              — Color theme definitions (Dark, Light, Cyberpunk, Ocean)
-├── SentimentAnalyzer   — Rule-based sentiment analysis engine
-├── KnowledgeBase       — Fact storage, retrieval, and learning
-├── ConversationMemory  — Context tracking and user preferences
-├── MathEngine          — Safe mathematical expression evaluator
-├── TaskManager         — Task CRUD with priorities
-├── ResponseEngine      — Pattern matching and response generation
-└── AuraGUI            — Modern tkinter interface
+├── Terminal          — ANSI escape code engine (colors, cursor, 24-bit RGB)
+├── Animator          — Typing effects, spinners, progress bars, matrix rain
+├── Matrix            — Full matrix math (mul, add, transpose, softmax, hadamard)
+├── NeuralNetwork     — Multi-layer NN with backpropagation from scratch
+├── MarkovChain       — N-gram text generation with temperature sampling
+├── AuraEngine        — AI core combining neural net + Markov + pattern matching
+└── AuraTerminal      — Animated terminal interface
+```
+
+### Neural Network Details
+
+```
+Input Layer:  [context_size * vocab_size] neurons (one-hot encoded characters)
+Hidden 1:     128 neurons (tanh activation)
+Hidden 2:     64 neurons (tanh activation)
+Output Layer: [vocab_size] neurons (softmax probability distribution)
+
+Training: Online backpropagation with cross-entropy loss
+Inference: Temperature-based sampling from output distribution
 ```
 
 ---
 
-## Themes
+## Examples
 
-- **Dark** — Deep navy with cyan accents (default)
-- **Light** — Clean white with blue accents
-- **Cyberpunk** — Neon magenta/cyan on deep purple
-- **Ocean** — Cool blues with seafoam highlights
+Generate a sorting algorithm:
+```
+> generate a quicksort
+
+# Generated by Aura Neural Engine | Language: python
+# Pattern: sort
+
+def quicksort(arr):
+    """Optimized quicksort with median-of-three pivot selection."""
+    if len(arr) <= 1:
+        return arr
+    ...
+```
+
+Explain a concept:
+```
+> explain async
+
+Async/await enables concurrent execution without threads.
+  - async def: declares a coroutine function
+  - await: suspends execution until result is ready
+  - Event loop: manages and schedules coroutines
+  ...
+```
+
+Train the neural network:
+```
+> train def hello(): print("world")
+
+Neural network trained on 28 characters.
+Markov chain updated with new patterns.
+My code generation has been enhanced with your input!
+```
 
 ---
 
-## Data Persistence
+## How It Works
 
-Aura stores data in `~/.aura/`:
-- `memory.json` — User info and conversation topics
-- `knowledge.json` — Learned facts
-- `settings.json` — User preferences
+1. **Input Processing**: User input is classified by intent (generate, explain, debug, etc.)
+2. **Neural Generation**: For code tasks, the character-level neural network generates token-by-token
+3. **Markov Enhancement**: The Markov chain provides structural code patterns
+4. **Template Fusion**: High-quality templates are selected and enhanced by the models
+5. **Live Learning**: New code fed via `train` improves future generation
 
 ---
 
@@ -123,4 +163,4 @@ Copyright (c) 2026 Logix. All rights reserved.
 
 ---
 
-*Built with pure Python. No APIs. No external libraries. Just intelligence.*
+*Real neural network. Real code generation. Zero dependencies. Pure Python.*
